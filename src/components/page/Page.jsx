@@ -1,7 +1,8 @@
 import React from 'react';
 import './Page.css';
 
-export default function CollaborationPage() {
+
+function CollaborationPage() {
   return (
     <div className="collab-container">
       {/* Barre latérale / Sidebar */}
@@ -120,3 +121,4 @@ export default function CollaborationPage() {
     </div>
   );
 }
+export default CollaborationPage
