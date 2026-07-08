@@ -1,4 +1,4 @@
-export default function PersonCard({
+function PersonCard({
     nom,
     presentation,
     email,
@@ -34,3 +34,5 @@ export default function PersonCard({
         </div>
     );
 }
+
+export default PersonCard

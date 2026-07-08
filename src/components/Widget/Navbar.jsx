@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 
-export default function Navbar() {
+
+function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -56,3 +57,4 @@ export default function Navbar() {
     </nav>
   );
 }
+export default Navbar
