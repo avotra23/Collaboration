@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <p>Niova</p>
+      <h1>Vite + React</h1>
     </>
   )
 }
