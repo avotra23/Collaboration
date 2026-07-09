@@ -12,11 +12,11 @@ function CollaborationPage() {
         github: "https://github.com/jeandupont",
       },
       {
-        nom: "Avotra",
+        nom: "Manda Avotriniaina",
         presentation:
           "Developpeur Backend spécialisé dans les API REST et les bases de données.",
-        email: "marie@gmail.com",
-        github: "https://github.com/mariemartin",
+        email: "avotramanda23@gmail.com",
+        github: "https://github.com/avotra23",
       },
       {
         nom: "Voary Ndrina",
@@ -32,7 +32,7 @@ function CollaborationPage() {
         Notre équipe
       </h1>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 animate-bouncing">
         {personnes.map((personne) => (
           <PersonCard
             key={personne.email}
