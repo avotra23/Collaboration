@@ -5,8 +5,8 @@ function PersonCard({
     github,
 }) {
     return (
-        <div className="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-            <h2 className="text-2xl font-bold rounded-xxl p-1 text-blue-500">
+        <div className="bg-white rounded-xl shadow-lg p-6 mx-auto hover:shadow-xl transition ">
+            <h2 className="text-2xl font-bold rounded-xxl p-1 text-blue-500 animate-pulse animate-ease-in">
                 {nom}
             </h2>
 

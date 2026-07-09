@@ -5,12 +5,12 @@ function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="bg-blue-600 text-white shadow-lg">
-      <div className="max-w-7xl mx-auto px-4">
+    <nav className="bg-blue-600 text-white shadow-lg px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0 font-bold text-2xl">
-            Logo
+            Collaboration
           </div>
 
           {/* Desktop Menu */}
@@ -18,7 +18,6 @@ function Navbar() {
             <a href="#" className="hover:text-blue-200 transition">Home</a>
             <a href="#" className="hover:text-blue-200 transition">About</a>
             <a href="#" className="hover:text-blue-200 transition">Services</a>
-            <a href="#" className="hover:text-blue-200 transition">Contact</a>
           </div>
 
           {/* Mobile Menu Button */}

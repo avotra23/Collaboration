@@ -1,5 +1,6 @@
 import React from 'react';
 import PersonCard from '../Widget/PersonCard.jsx';
+import LoadingButton from '../Widget/loadingBtn.jsx';
 
 
 function CollaborationPage() {
@@ -9,7 +10,7 @@ function CollaborationPage() {
         presentation:
           "Etudiant en informatique passionné par le développement web et les nouvelles technologies.",
         email: "jean@gmail.com",
-        github: "https://github.com/jeandupont",
+        github: "https://github.com/avotra23/Collaboration.git",
       },
       {
         nom: "Manda Avotriniaina",
@@ -42,6 +43,9 @@ function CollaborationPage() {
             github={personne.github}
           />
         ))}
+      </div>
+      <div className="flex justify-center mt-10">
+        <LoadingButton isLoading={true}>Loading...</LoadingButton>
       </div>
     </div>
   );
